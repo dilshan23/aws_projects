@@ -1,1 +1,1 @@
-aws kinesis
+1.aws kinesis

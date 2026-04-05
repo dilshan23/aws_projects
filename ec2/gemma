@@ -1,0 +1,17 @@
+sudo apt update
+sudo apt install python3-pip
+# Install the venv module
+sudo apt install python3-venv
+
+# Create a folder for your project and a virtual environment
+mkdir gemma-project && cd gemma-project
+python3 -m venv venv
+
+# Activate it
+source venv/bin/activate
+
+# Now install the ollama library without needing sudo
+pip install ollama playwright
+playwright install chromium
+# This will use sudo internally to install the missing .so libraries
+playwright install-deps
